@@ -1,1 +1,0 @@
-[Link to Page2](https://github.com/cityuseattle/CybersecurityClub/wiki/Page2)
